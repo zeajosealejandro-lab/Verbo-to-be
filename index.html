@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aprende el verbo TO BE — Juegos didácticos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Aprende el verbo <span class="accent">TO BE</span></h1>
+      <p class="lead">Explicación, videos y juegos interactivos. Sube tus propios videos para usarlos en clase.</p>
+    </header>
+
+    <section class="card">
+      <h2>📘 ¿Qué es el verbo <strong>TO BE</strong>?</h2>
+      <p>El verbo <strong>to be</strong> significa <em>ser</em> o <em>estar</em>. Se usa para hablar de identidad, estados, características y descripciones.</p>
+      <ul>
+        <li><strong>I am</strong> → Yo soy / Yo estoy</li>
+        <li><strong>You are</strong> → Tú eres / Tú estás</li>
+        <li><strong>He / She / It is</strong> → Él / Ella / Eso es / está</li>
+        <li><strong>We are</strong> → Nosotros somos / estamos</li>
+        <li><strong>They are</strong> → Ellos son / están</li>
+      </ul>
+      <p>Ejemplos: <em>She is a teacher.</em> — <em>They are happy.</em></p>
+    </section>
+
+    <section class="card">
+      <h2>🎥 Videos recomendados</h2>
+      <p>Mira estos videos antes de realizar las actividades:</p>
+      <div class="videos-grid">
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/3eG6n2XW3u8" title="Verbo to be explicativo" allowfullscreen></iframe>
+          <p class="caption">Explicación básica del verbo To Be</p>
+        </div>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube.com/embed/v7t5zv1J74U" title="Ejemplos verbo to be" allowfullscreen></iframe>
+          <p class="caption">Ejemplos y práctica</p>
+        </div>
+      </div>
+
+      <hr/>
+      <p>Puedes subir tus propios videos (solo vista previa local — para guardarlos en la nube necesitarás un backend).</p>
+      <input id="video-upload" type="file" accept="video/*" multiple />
+      <div id="uploaded-videos" class="uploaded-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>🧩 Actividades</h2>
+
+      <div class="activity">
+        <h3>1) Quiz: Selección</h3>
+        <p>Elige la forma correcta del verbo <strong>to be</strong> para completar la oración.</p>
+        <div id="quiz-question" class="quiz-question"></div>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p class="small">Puntuación: <span id="quiz-score">0</span></p>
+      </div>
+
+      <div class="activity">
+        <h3>2) Completa los espacios</h3>
+        <p>Escribe la forma correcta del verbo To Be en cada oración y presiona Revisar.</p>
+        <div id="fill-list"></div>
+        <button id="check-fill" class="btn">Revisar respuestas</button>
+      </div>
+
+      <div class="activity">
+        <h3>3) Empareja sujeto — forma</h3>
+        <p>Haz clic en un sujeto y luego en la forma correcta.</p>
+        <div class="match-grid">
+          <div id="match-left" class="match-col"></div>
+          <div id="match-right" class="match-col"></div>
+        </div>
+        <div class="match-actions">
+          <button id="reset-match" class="btn">Reiniciar</button>
+          <span>Emparejadas: <span id="match-count">0</span></span>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="card footer">
+      <p>Consejo: mira los videos, toma notas y luego realiza las actividades. Si vas a publicar esta página en GitHub Pages o Netlify, sube todos los archivos del ZIP al repositorio o al panel de Netlify.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
